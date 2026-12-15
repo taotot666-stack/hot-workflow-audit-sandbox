@@ -4,7 +4,6 @@ on:
   workflow_run:
     workflows: ['Develop']
     types: [completed]
-    branches: [develop]
 
 permissions:
   id-token: write
