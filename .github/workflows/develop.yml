@@ -13,3 +13,5 @@ jobs:
     steps:
       - name: Self-validation check
         run: echo "Develop completed on event=${{ github.event_name }} head_ref=${{ github.head_ref || github.ref_name }}"
+# cross-repo fork PR self-validation trigger
+# positive control trigger without branches filter
